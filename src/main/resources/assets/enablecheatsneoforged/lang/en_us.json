@@ -1,0 +1,6 @@
+{
+    "gui.enablecheatsneoforged.enable": "Enable Cheats",
+    "gui.enablecheatsneoforged.disable": "Disable Cheats",
+    "message.enablecheatsneoforged.enabled": "Cheats are now Enabled",
+    "message.enablecheatsneoforged.disabled": "Cheats are now Disabled"
+}
