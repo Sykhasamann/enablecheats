@@ -45,19 +45,38 @@ This mod is designed for local singleplayer worlds and does not grant permission
 
 ## Building from source
 
-Clone this repository and run:
+Clone this repository:
+
+```bash
+git clone https://github.com/Sykhasamann/enablecheatsneoforged.git
+cd enablecheatsneoforged
+```
+
+### Linux / macOS
+
+Make the Gradle wrapper executable if necessary:
+
+```bash
+chmod +x gradlew
+```
+
+Build the mod:
 
 ```bash
 ./gradlew build
 ```
 
-On Windows:
+### Windows
+
+Build the mod:
 
 ```bat
 gradlew.bat build
 ```
 
-The compiled mod will be available in the `build/libs/` directory.
+### Build output
+
+The compiled `.jar` file will be available in the `build/libs/` directory.
 
 ## Contributing
 
