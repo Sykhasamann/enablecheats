@@ -32,20 +32,29 @@ public class enablecheatsneoforged {
             return;
         }
 
-        // Find the lowest existing button rather than relying on legacy IDs.
-        int bottom = -1;
+        // Insert the cheats button above the last button.
+        Button lastButton = null;
+
         for (var listener : event.getListenersList()) {
             if (listener instanceof Button button) {
-                bottom = Math.max(bottom, button.getY() + button.getHeight());
+                if (lastButton == null || button.getY() > lastButton.getY()) {
+                    lastButton = button;
+                }
             }
         }
-        if (bottom < 0)
+
+        if (lastButton == null)
             return;
+
         int width = event.getScreen().width;
         int height = event.getScreen().height;
-        int y = bottom + 4;
-        if (y + 20 > height)
+        int y = lastButton.getY();
+
+        if (y + 24 + lastButton.getHeight() > height)
             return;
+
+        lastButton.setY(y + 24);
+
         event.addListener(Button.builder(label(data.isAllowCommands()), button -> {
             if (mc.getSingleplayerServer() != server || server.isPublished())
                 return;
