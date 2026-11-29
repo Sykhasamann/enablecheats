@@ -2,7 +2,7 @@
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.3-green)
 ![NeoForge](https://img.shields.io/badge/Mod%20Loader-NeoForge-orange)
-![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+![Version](https://img.shields.io/github/v/release/Sykhasamann/enablecheatsneoforged)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 A lightweight Minecraft mod that allows you to enable or disable cheats in singleplayer directly from the pause menu, without opening your world to LAN.
