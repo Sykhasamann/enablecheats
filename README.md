@@ -25,7 +25,7 @@ A modern NeoForge port of the original **Enable Cheats** mod by Modmuss50.
 |---|---|
 | Minecraft | 26.3 |
 | Mod loader | NeoForge |
-| NeoForge tested version | 26.3.0.118 |
+| NeoForge tested version | 26.3.0.119 |
 
 ## Installation
 
