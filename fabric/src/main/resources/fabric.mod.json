@@ -11,9 +11,9 @@
         "Modmuss50 - Original Enable Cheats mod"
     ],
     "contact": {
-        "homepage": "https://www.curseforge.com/minecraft/mc-mods/enable-cheats-neoforged",
-        "sources": "https://github.com/Sykhasamann/enablecheatsneoforged",
-        "issues": "https://github.com/Sykhasamann/enablecheatsneoforged/issues"
+        "homepage": "https://www.curseforge.com/minecraft/mc-mods/enable-cheats-multiloader",
+        "sources": "https://github.com/Sykhasamann/enablecheats",
+        "issues": "https://github.com/Sykhasamann/enablecheats/issues"
     },
     "license": "MIT",
     "icon": "icon.png",
