@@ -3,7 +3,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.3-green)
 ![NeoForge](https://img.shields.io/badge/Mod%20Loader-NeoForge-orange)
 ![Fabric](https://img.shields.io/badge/Mod%20Loader-Fabric-dbd0b4)
-![Version](https://img.shields.io/github/v/release/Sykhasamann/enablecheatsneoforged)
+![Version](https://img.shields.io/github/v/release/Sykhasamann/enablecheats)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 A lightweight Minecraft mod that allows you to enable or disable cheats in singleplayer directly from the pause menu, without opening your world to LAN.
@@ -55,8 +55,8 @@ Building requires JDK 25. The included Gradle wrapper manages the Gradle version
 Clone this repository:
 
 ```bash
-git clone https://github.com/Sykhasamann/enablecheatsneoforged.git
-cd enablecheatsneoforged
+git clone https://github.com/Sykhasamann/enablecheats.git
+cd enablecheats
 ```
 
 ### Linux / macOS
