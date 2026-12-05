@@ -1,0 +1,32 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "Easily enable or disable cheats in singleplayer directly from the pause menu, without opening your world to LAN.",
+    "authors": [
+        "Sykhasamann"
+    ],
+    "contributors": [
+        "Modmuss50 - Original Enable Cheats mod"
+    ],
+    "contact": {
+        "homepage": "https://www.curseforge.com/minecraft/mc-mods/enable-cheats-neoforged",
+        "sources": "https://github.com/Sykhasamann/enablecheatsneoforged",
+        "issues": "https://github.com/Sykhasamann/enablecheatsneoforged/issues"
+    },
+    "license": "MIT",
+    "icon": "icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "io.github.sykhasamann.enablecheatsfabricated.EnableCheatsFabricated"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=${loader_version}",
+        "minecraft": "~${minecraft_version}",
+        "java": ">=${java_version}",
+        "fabric-api": "*"
+    }
+}
