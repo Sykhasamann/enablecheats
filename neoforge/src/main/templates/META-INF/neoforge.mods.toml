@@ -1,27 +1,27 @@
 
-license="${mod_license}"
+license = "${mod_license}"
 
 [[mods]] #mandatory
 
-modId="${mod_id}" #mandatory
+modId = "${mod_id}" #mandatory
 
-version="${mod_version}" #mandatory
+version = "${mod_version}" #mandatory
 
-displayName="${mod_name}" #mandatory
+displayName = "${mod_name}" #mandatory
 
 iconFile = "icon.png"
 
-credits="Modmuss50 - Original Enable Cheats mod"
+credits = "Modmuss50 - Original Enable Cheats mod"
 
-authors="Sykhasamann"
+authors = "Sykhasamann"
 
-description='''
+description = '''
 Easily enable or disable cheats in singleplayer directly from the pause menu, without opening your world to LAN.
 '''
 
-issueTrackerURL="https://github.com/Sykhasamann/enablecheatsneoforged/issues"
+issueTrackerURL = "https://github.com/Sykhasamann/enablecheatsneoforged/issues"
 
-displayURL="https://www.curseforge.com/minecraft/mc-mods/enable-cheats-neoforged"
+displayURL = "https://www.curseforge.com/minecraft/mc-mods/enable-cheats-neoforged"
 
 [[dependencies.${mod_id}]] #optional
     modId="neoforge" #mandatory
