@@ -1,0 +1,6 @@
+{
+    "gui.enablecheats.enable": "Enable Cheats",
+    "gui.enablecheats.disable": "Disable Cheats",
+    "message.enablecheats.enabled": "Cheats are now Enabled",
+    "message.enablecheats.disabled": "Cheats are now Disabled"
+}

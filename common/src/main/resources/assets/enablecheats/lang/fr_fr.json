@@ -1,0 +1,6 @@
+{
+    "gui.enablecheats.enable": "Activer les commandes",
+    "gui.enablecheats.disable": "Désactiver les commandes",
+    "message.enablecheats.enabled": "Commandes activées",
+    "message.enablecheats.disabled": "Commandes désactivées"
+}
