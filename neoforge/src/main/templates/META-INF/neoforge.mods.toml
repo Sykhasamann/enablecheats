@@ -19,7 +19,7 @@ description = '''
 Easily enable or disable cheats in singleplayer directly from the pause menu, without opening your world to LAN.
 '''
 
-issueTrackerURL = https://github.com/Sykhasamann/enablecheats/issues"
+issueTrackerURL="https://github.com/Sykhasamann/enablecheats/issues"
 
 displayURL = "https://www.curseforge.com/minecraft/mc-mods/enable-cheats-multiloader"
 
