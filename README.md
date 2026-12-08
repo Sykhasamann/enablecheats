@@ -33,7 +33,7 @@ A modern MultiLoader port of the original **Enable Cheats** mod by Modmuss50, su
 
 ## Installation
 
-1. Install Fabric or NeoForge for Minecraft 26.3.
+1. Install Fabric or NeoForge for Minecraft 26.4.
 2. If using Fabric, install Fabric API.
 3. Download the JAR matching your mod loader from the [Releases](../../releases) section.
 4. Place the JAR in your Minecraft `mods` folder. Do not install both loader variants.
