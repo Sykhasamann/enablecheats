@@ -25,11 +25,11 @@ A modern MultiLoader port of the original **Enable Cheats** mod by Modmuss50, su
 
 | Requirement | Version |
 |---|---|
-| Minecraft | 26.3 |
+| Minecraft | 26.4 |
 | Java | 25 or newer |
-| NeoForge | 26.3.0.118 or newer, for Minecraft 26.3 |
+| NeoForge | 26.4.0.0-beta or newer, for Minecraft 26.4 |
 | Fabric Loader | 0.20.1 or newer |
-| Fabric API | Required on Fabric (use a version compatible with Minecraft 26.3) |
+| Fabric API | Required on Fabric (use a version compatible with Minecraft 26.4) |
 
 ## Installation
 
