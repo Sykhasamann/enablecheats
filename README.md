@@ -1,6 +1,6 @@
 # Enable Cheats
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.3-green)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.4-green)
 ![NeoForge](https://img.shields.io/badge/Mod%20Loader-NeoForge-orange)
 ![Fabric](https://img.shields.io/badge/Mod%20Loader-Fabric-dbd0b4)
 ![Version](https://img.shields.io/github/v/release/Sykhasamann/enablecheats)
