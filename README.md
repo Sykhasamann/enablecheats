@@ -1,6 +1,6 @@
 # Enable Cheats
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.4-green)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.4.1-green)
 ![NeoForge](https://img.shields.io/badge/Mod%20Loader-NeoForge-orange)
 ![Fabric](https://img.shields.io/badge/Mod%20Loader-Fabric-dbd0b4)
 ![Version](https://img.shields.io/github/v/release/Sykhasamann/enablecheats)
@@ -25,15 +25,15 @@ A modern MultiLoader port of the original **Enable Cheats** mod by Modmuss50, su
 
 | Requirement | Version |
 |---|---|
-| Minecraft | 26.4 |
+| Minecraft | 26.4.1 |
 | Java | 25 or newer |
-| NeoForge | 26.4.0.0-beta or newer, for Minecraft 26.4 |
+| NeoForge | 26.4.1.3-beta or newer, for Minecraft 26.4.1 |
 | Fabric Loader | 0.20.1 or newer |
-| Fabric API | Required on Fabric (use a version compatible with Minecraft 26.4) |
+| Fabric API | Required on Fabric (use a version compatible with Minecraft 26.4.1) |
 
 ## Installation
 
-1. Install Fabric or NeoForge for Minecraft 26.4.
+1. Install Fabric or NeoForge for Minecraft 26.4.1.
 2. If using Fabric, install Fabric API.
 3. Download the JAR matching your mod loader from the [Releases](../../releases) section.
 4. Place the JAR in your Minecraft `mods` folder. Do not install both loader variants.
